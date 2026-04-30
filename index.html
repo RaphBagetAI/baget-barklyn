@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barklyn - On-demand GPS-tracked Dog Walks in Brooklyn</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;700&display=swap');
+
+    :root {
+      --terra-primary: #C4654A;
+      --sage-secondary: #7D8B69;
+      --linen-bg: #FAF6F1;
+      --warm-brown-text: #3D2B1F;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--linen-bg);
+      color: var(--warm-brown-text);
+    }
+
+    h1, h2, h3 {
+      font-family: 'DM Serif Display', serif;
+    }
+
+    .rounded-xxl {
+      border-radius: 24px;
+    }
+
+    .blob {
+      position: absolute;
+      filter: blur(70px);
+      opacity: 0.3;
+      z-index: -1;
+      border-radius: 60% 40% 40% 60% / 60% 60% 40% 40%;
+    }
+
+    .blob1 {
+      width: 320px;
+      height: 280px;
+      background: var(--terra-primary);
+      top: -80px;
+      left: -70px;
+    }
+
+    .blob2 {
+      width: 260px;
+      height: 240px;
+      background: var(--sage-secondary);
+      bottom: -60px;
+      right: -60px;
+    }
+
+  </style>
+</head>
+<body class="relative min-h-screen">
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <header class="max-w-5xl mx-auto p-6 flex justify-between items-center">
+    <div class="text-3xl font-semibold text-terra-primary select-none">Barklyn</div>
+    <nav class="space-x-6 text-sage-secondary font-semibold">
+      <a href="#owners" class="hover:underline">For Pet Owners</a>
+      <a href="#walkers" class="hover:underline">For Walkers</a>
+      <a href="#waitlist" class="hover:underline">Join Waitlist</a>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <section class="text-center mb-14">
+      <h1 class="text-5xl md:text-6xl font-serif font-extrabold mb-4 leading-tight">
+        The Best Walk Your Dog Ever Had
+      </h1>
+      <p class="text-xl text-warm-brown-text/90 max-w-xl mx-auto">
+        Connect with vetted local walkers in Brooklyn for on-demand, GPS-tracked dog walks. Trusted care with instant walk report cards and fair pay for walkers.
+      </p>
+      <div class="mt-8 flex justify-center gap-6">
+        <a href="#owners" class="inline-block bg-terra-primary text-white font-semibold rounded-xxl px-8 py-4 shadow-md hover:bg-opacity-90 transition">
+          Book a Walk
+        </a>
+        <a href="#walkers" class="inline-block border border-terra-primary text-terra-primary font-semibold rounded-xxl px-8 py-4 shadow-md hover:bg-terra-primary hover:text-white transition">
+          Become a Walker
+        </a>
+      </div>
+    </section>
+
+    <section id="owners" class="mb-20 bg-white rounded-xxl p-10 shadow-lg">
+      <h2 class="text-4xl mb-4 text-terra-primary">For Pet Owners</h2>
+      <p class="mb-6 max-w-lg">
+        Book trusted local dog walkers in Brooklyn with live GPS tracking and instant walk report cards delivered right to your phone.
+      </p>
+      <ul class="list-disc list-inside space-y-2 text-sage-secondary max-w-lg">
+        <li>On-demand booking in zip codes 11201, 11215, 11231, 11217</li>
+        <li>Real-time GPS tracking and walk report cards</li>
+        <li>Only vetted, background-checked walkers in your neighborhood</li>
+        <li>Easy payments with transparent fees</li>
+      </ul>
+      <div class="mt-8">
+        <a href="#waitlist" class="inline-block bg-terra-primary text-white font-semibold rounded-xxl px-10 py-3 shadow-md hover:bg-opacity-90 transition">
+          Join Waitlist to Book
+        </a>
+      </div>
+    </section>
+
+    <section id="walkers" class="mb-20 bg-white rounded-xxl p-10 shadow-lg">
+      <h2 class="text-4xl mb-4 text-terra-primary">For Walkers</h2>
+      <p class="mb-6 max-w-lg">
+        Join Barklyn and keep 88% of your earnings. Benefit from instant payouts, GPS tracking for safety, and a vetted, local client base.
+      </p>
+      <ul class="list-disc list-inside space-y-2 text-sage-secondary max-w-lg">
+        <li>Lowest NYC commission at 12%</li>
+        <li>Instant payouts via secure payment platform</li>
+        <li>Background checks and ongoing quality standards</li>
+        <li>Grow your client base in Northwest Brooklyn neighborhoods</li>
+      </ul>
+      <div class="mt-8">
+        <a href="#waitlist" class="inline-block bg-transparent border border-terra-primary text-terra-primary font-semibold rounded-xxl px-10 py-3 shadow-md hover:bg-terra-primary hover:text-white transition">
+          Join the Walker Waitlist
+        </a>
+      </div>
+    </section>
+
+    <section id="waitlist" class="mb-20 bg-white rounded-xxl p-10 shadow-lg max-w-lg mx-auto">
+      <h2 class="text-4xl mb-4 text-terra-primary text-center">Join the Barklyn Waitlist</h2>
+      <p class="mb-6 text-center text-sage-secondary">
+        Be first to book a walk or become a trusted walker in Brooklyn's most vibrant neighborhoods.
+      </p>
+      <form id="waitlist-form" class="space-y-6" autocomplete="off">
+        <div>
+          <label for="name" class="block font-semibold mb-1 text-warm-brown-text">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required class="w-full rounded-xxl border border-sage-secondary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-terra-primary" />
+        </div>
+        <div>
+          <label for="email" class="block font-semibold mb-1 text-warm-brown-text">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required class="w-full rounded-xxl border border-sage-secondary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-terra-primary" />
+        </div>
+        <div>
+          <label for="role" class="block font-semibold mb-1 text-warm-brown-text">I'm a</label>
+          <select id="role" name="role" required class="w-full rounded-xxl border border-sage-secondary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-terra-primary">
+            <option value="owner">Pet Owner looking for walkers</option>
+            <option value="walker">Dog Walker looking for work</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full bg-terra-primary text-white font-semibold rounded-xxl py-3 hover:bg-opacity-90 transition">Join Waitlist</button>
+        <p id="form-message" class="text-center mt-4 font-semibold"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="text-center text-sage-secondary font-semibold mb-6">
+    &copy; 2026 Barklyn. All rights reserved.
+  </footer>
+
+  <script>
+    const form = document.getElementById('waitlist-form');
+    const messageEl = document.getElementById('form-message');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      messageEl.textContent = '';
+
+      const formData = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        role: form.role.value
+      };
+
+      try {
+        const response = await fetch('https://app.baget.ai/api/public/databases/28f11dd5-5a06-4056-aa81-5a666efe47ca/rows', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ data: formData })
+        });
+
+        if (response.ok) {
+          messageEl.textContent = 'Thanks — we\'ll be in touch soon.';
+          messageEl.style.color = 'green';
+          form.reset();
+        } else {
+          throw new Error('Failed to submit form');
+        }
+      } catch (error) {
+        messageEl.textContent = 'Sorry, there was a problem submitting your info. Please try again later.';
+        messageEl.style.color = 'red';
+      }
+    });
+  </script>
+</body>
+</html>
